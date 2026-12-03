@@ -1,0 +1,10 @@
+/* Pagine legali */
+.legal-header { border-bottom: 1px solid var(--line-soft); background: var(--white); }
+.legal-header .container { display: flex; align-items: center; min-height: 76px; }
+.legal { padding-block: clamp(3rem, 2rem + 4vw, 5rem); text-align: left; }
+.legal .eyebrow, .legal h1 { text-align: center; }
+.legal h1 { font-size: var(--fs-h2); margin-bottom: 2rem; }
+.legal h2 { font-size: 1.6rem; margin: 2.25rem 0 .75rem; }
+.legal p { color: var(--text-soft); }
+.legal__draft { padding: 1rem 1.15rem; border-left: 2px solid var(--burgundy); background: var(--ivory); border-radius: 0 6px 6px 0; }
+.legal__updated { margin-top: 2.5rem; font-size: .85rem; }

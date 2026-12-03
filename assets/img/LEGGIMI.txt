@@ -1,0 +1,13 @@
+IMMAGINI DEL SITO
+
+Fotografie illustrative attualmente in uso (Unsplash, licenza gratuita, nessun volto riconoscibile),
+caricate direttamente da images.unsplash.com:
+- HERO:          images.unsplash.com/photo-1523032706561-36a9a42329de
+- GYROTONIC®:    images.unsplash.com/photo-1559662452-ec27d048ba16
+- GYROKINESIS®:  images.unsplash.com/photo-1568480119224-03b49bf7a8a9
+Sono immagini illustrative: non ritraggono la professionista, i suoi allievi o lo studio.
+Appena disponibili, sostituirle con fotografie originali autorizzate.
+
+RITRATTO (sezione Chi sono)
+Caricare in questa cartella: ritratto-giovanna-crisafulli.webp (800x800, quadrato).
+Il sito lo mostra automaticamente nel cerchio; finché manca resta il segnaposto rotondo.
